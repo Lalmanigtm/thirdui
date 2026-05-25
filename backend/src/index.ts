@@ -1,13 +1,16 @@
 import express from "express";
 import dotenv from "dotenv";
-import { connectDb } from "./configs/connectDb";
+import { connectDb } from "./configs/connectDb.js";
+import cookieParser from "cookie-parser";
+import authRouter from "./routes/auth.route.js";
 dotenv.config();
 
 const app = express();
 
-app.get("/", (req, res) => {
-  res.send("Hello World!");
-});
+app.use(express.json());
+app.use(cookieParser());
+
+app.use("/api/auth", authRouter);
 
 const port = process.env.PORT || 3001;
 app.listen(port, () => {
