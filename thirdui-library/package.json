@@ -1,0 +1,28 @@
+{
+  "name": "thirdui-library",
+  "version": "1.0.4",
+  "description": "this is the library ",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup"
+  },
+  "keywords": [
+    "NPM",
+    "LIBRARY"
+  ],
+  "author": "Lalmani",
+  "license": "ISC",
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.15",
+    "@types/react-dom": "^19.2.3",
+    "tsup": "^8.5.1",
+    "typescript": "^6.0.3"
+  }
+}
